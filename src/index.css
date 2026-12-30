@@ -988,3 +988,11 @@ button {
 .history-delete { flex: 0 0 auto; border: 1px solid #583b36; border-radius: 7px; color: #e89a8f; padding: 10px; }
 .shell.light .history-delete { border-color: #e5c8c3; color: #9a4037; }
 @media(max-width:620px) { .history-entry { align-items: stretch; } .history-entry .history-row { min-width: 0; } .history-delete { align-self: center; } }
+
+/* PHP/MySQL cPanel frontend additions */
+.settings-card select { display:block; width:100%; margin-top:8px; padding:12px; border:1px solid #33392e; border-radius:7px; background:#0c0e0b; color:#e9ede4; font-size:12px; }
+.shell.light .settings-card select { background:#fff; border-color:#d5ddca; color:#20251b; }
+.new-check-form { margin-top:24px; }
+.text-button { border:0; background:transparent; color:#baff45; font-size:11px; }
+.program-info { flex:1; min-width:120px; }
+@media(max-width:620px){ .service-hero { flex-wrap:wrap; } .service-hero .ready-btn { width:100%; } .report-actions { flex-wrap:wrap; } }
